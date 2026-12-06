@@ -8,7 +8,7 @@ const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
 const T = window.THREE;
 const CLAVE_LS = 'boceto3d.proyecto';
-const VERSION = '3.7.1';
+const VERSION = '3.7.2';
 
 /* ===================== MATERIALES ===================== */
 const MATERIALES = {

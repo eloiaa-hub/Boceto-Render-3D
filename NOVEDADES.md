@@ -1,5 +1,8 @@
 # Novedades de Boceto a Render 3D
 
+## v3.7.2
+- ⬡ **Ida y vuelta con Nodo-Muebles**: los proyectos que vienen de Nodo-Muebles llevan sus nodos y Boceto los conserva al guardar; al volver a abrirlos en Nodo-Muebles se recuperan (o se elige entre los nodos y las piezas cambiadas aquí). Los proyectos de Boceto se abren en Nodo-Muebles con el nodo «Piezas de Boceto».
+
 ## v3.7.1
 - 🌅 **Luz rasante** (en «Escena y luz»): una luz muy baja, como la de una ventana a media tarde, con poco relleno. Da una sombra larga y marcada y se lee el relieve de la madera y de las juntas del suelo. «Luz: giro» cambia su dirección. Se guarda en el proyecto.
 - En la habitación y con foto de fondo hay menos luz de relleno, para que la sombra del mueble se vea en el suelo sin tener que subir la luz.

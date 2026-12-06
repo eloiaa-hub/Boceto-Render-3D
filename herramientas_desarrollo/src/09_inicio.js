@@ -264,7 +264,7 @@ $('#bGuardar').onclick = () => modal('Guardar proyecto', `<label class="fila">No
   } }]);
 $('#bAbrir').onclick = async () => {
   const f = await leerArchivo('.json,application/json', true); if (!f) return;
-  try { const o = JSON.parse(f.datos); if (!Array.isArray(o.piezas)) throw 0; await cargarProyecto(o); aviso('Proyecto abierto: ' + f.nombre); }
+  try { const o = JSON.parse(f.datos); if (!Array.isArray(o.piezas)) throw 0; await cargarProyecto(o); aviso(o.nodoMuebles ? 'Mueble de Nodo-Muebles: lleva sus nodos. Guárdalo con 💾 y ábrelo en Nodo-Muebles para recuperarlos' : 'Proyecto abierto: ' + f.nombre, o.nodoMuebles ? 6000 : 2600); }
   catch (e) { aviso('Ese archivo no es un proyecto de Boceto a Render 3D'); }
 };
 function listaEjemplos() {
